@@ -1,0 +1,201 @@
+id,name,host_id,host_name,neighbourhood_group,neighbourhood,latitude,longitude,room_type,price,minimum_nights,number_of_reviews,last_review,reviews_per_month,calculated_host_listings_count,availability_365
+1,Shared room in Harlem,36,Host_36,Manhattan,Harlem,40.736197,-74.23252,Shared room,82,2,71,2024-12-04,3.42,9,44
+2,Entire home/apt in Midtown,65,Host_65,Manhattan,Midtown,40.588176,-73.925904,Entire home/apt,348,1,287,2024-04-23,3.28,9,214
+3,Shared room in Midtown,55,Host_55,Manhattan,Midtown,40.538687,-73.783878,Shared room,107,3,79,2024-04-25,1.75,2,194
+4,Entire home/apt in Great Kills,94,Host_94,Staten Island,Great Kills,40.730941,-73.862485,Entire home/apt,275,5,63,2024-07-03,2.8,10,185
+5,Private room in Midtown,11,Host_11,Manhattan,Midtown,40.648072,-74.134771,Private room,477,2,51,2024-07-09,2.32,6,83
+6,Shared room in Astoria,82,Host_82,Queens,Astoria,40.773846,-73.786431,Shared room,63,5,125,2024-03-15,1.96,9,112
+7,Entire home/apt in Midtown,41,Host_41,Manhattan,Midtown,40.762175,-74.032402,Entire home/apt,245,3,33,2024-04-19,4.39,6,108
+8,Private room in Riverdale,18,Host_18,Bronx,Riverdale,40.65976,-74.129374,Private room,166,6,287,2024-09-09,3.76,7,298
+9,Private room in DUMBO,12,Host_12,Brooklyn,DUMBO,40.525411,-74.040109,Private room,426,1,56,2024-03-21,0.88,7,305
+10,Private room in Morrisania,71,Host_71,Bronx,Morrisania,40.6174,-74.163013,Private room,480,1,58,2024-11-18,3.78,6,57
+11,Shared room in Chelsea,98,Host_98,Manhattan,Chelsea,40.579564,-74.044347,Shared room,65,5,54,2024-11-10,4.22,9,311
+12,Shared room in DUMBO,1,Host_1,Brooklyn,DUMBO,40.52317,-73.767095,Shared room,102,4,9,2024-02-12,4.41,5,122
+13,Shared room in Harlem,63,Host_63,Manhattan,Harlem,40.606023,-73.770162,Shared room,37,7,272,2024-03-05,3.33,9,84
+14,Shared room in Riverdale,97,Host_97,Bronx,Riverdale,40.680594,-74.113652,Shared room,71,6,159,2024-07-22,3.28,8,264
+15,Entire home/apt in Chelsea,76,Host_76,Manhattan,Chelsea,40.52696,-74.232723,Entire home/apt,323,2,112,2024-01-03,3.57,1,117
+16,Shared room in Astoria,31,Host_31,Queens,Astoria,40.689068,-73.818459,Shared room,91,6,248,2024-04-18,0.75,10,295
+17,Entire home/apt in Riverdale,13,Host_13,Bronx,Riverdale,40.761382,-73.894601,Entire home/apt,377,4,181,2024-07-14,2.39,1,344
+18,Shared room in Upper East Side,44,Host_44,Manhattan,Upper East Side,40.611418,-74.112606,Shared room,47,2,98,2024-04-18,2.3,7,93
+19,Shared room in Upper East Side,13,Host_13,Manhattan,Upper East Side,40.662566,-73.985253,Shared room,32,6,276,2024-01-03,4.64,4,85
+20,Entire home/apt in Fordham,49,Host_49,Bronx,Fordham,40.787363,-74.164862,Entire home/apt,41,4,135,2024-08-10,2.17,9,338
+21,Entire home/apt in Flushing,75,Host_75,Queens,Flushing,40.70114,-73.781004,Entire home/apt,416,5,31,2024-12-11,0.38,10,244
+22,Shared room in Williamsburg,11,Host_11,Brooklyn,Williamsburg,40.598486,-73.923014,Shared room,67,1,34,2024-11-28,1.25,2,291
+23,Private room in St. George,85,Host_85,Staten Island,St. George,40.606246,-74.178017,Private room,338,5,267,2024-06-09,1.1,6,122
+24,Private room in Jamaica,97,Host_97,Queens,Jamaica,40.585262,-74.10414,Private room,77,1,234,2024-10-19,4.98,2,275
+25,Entire home/apt in Astoria,48,Host_48,Queens,Astoria,40.767145,-73.944969,Entire home/apt,185,2,224,2024-09-23,1.58,9,4
+26,Private room in Midtown,15,Host_15,Manhattan,Midtown,40.581439,-73.901169,Private room,495,1,283,2024-03-09,1.48,4,175
+27,Private room in Forest Hills,33,Host_33,Queens,Forest Hills,40.633423,-74.178049,Private room,473,1,47,2024-11-14,4.16,1,1
+28,Shared room in Flushing,57,Host_57,Queens,Flushing,40.514411,-74.046931,Shared room,129,5,4,2024-02-03,4.73,3,279
+29,Private room in New Dorp,17,Host_17,Staten Island,New Dorp,40.541117,-73.820936,Private room,61,3,186,2024-01-12,1.13,4,341
+30,Shared room in Morrisania,20,Host_20,Bronx,Morrisania,40.820894,-73.774765,Shared room,80,7,83,2024-03-14,0.22,6,210
+31,Entire home/apt in Park Slope,90,Host_90,Brooklyn,Park Slope,40.622076,-73.81256,Entire home/apt,95,4,19,2024-08-08,1.08,8,179
+32,Entire home/apt in Bushwick,85,Host_85,Brooklyn,Bushwick,40.756593,-74.030177,Entire home/apt,138,4,168,2024-05-28,0.44,5,179
+33,Entire home/apt in Great Kills,15,Host_15,Staten Island,Great Kills,40.638275,-73.817465,Entire home/apt,489,3,91,2024-10-09,0.29,10,222
+34,Shared room in Morrisania,15,Host_15,Bronx,Morrisania,40.87023,-73.953851,Shared room,118,5,97,2024-05-02,3.57,1,266
+35,Private room in Park Slope,9,Host_9,Brooklyn,Park Slope,40.623714,-74.025384,Private room,380,3,160,2024-11-28,0.71,5,259
+36,Shared room in Belmont,17,Host_17,Bronx,Belmont,40.62038,-73.948635,Shared room,69,4,194,2024-11-24,4.52,10,291
+37,Private room in Chelsea,27,Host_27,Manhattan,Chelsea,40.770251,-73.968854,Private room,260,7,296,2024-10-21,1.68,8,226
+38,Private room in Williamsburg,66,Host_66,Brooklyn,Williamsburg,40.624168,-73.80639,Private room,379,6,171,2024-02-27,4.76,4,344
+39,Entire home/apt in Williamsburg,32,Host_32,Brooklyn,Williamsburg,40.787338,-74.038812,Entire home/apt,283,5,37,2024-08-14,4.44,10,99
+40,Entire home/apt in Riverdale,84,Host_84,Bronx,Riverdale,40.520087,-74.112941,Entire home/apt,392,1,54,2024-07-08,0.96,9,237
+41,Entire home/apt in Upper East Side,60,Host_60,Manhattan,Upper East Side,40.826003,-73.759389,Entire home/apt,381,5,286,2024-10-11,4.76,8,313
+42,Private room in Morrisania,21,Host_21,Bronx,Morrisania,40.693839,-74.118415,Private room,420,7,243,2024-08-09,3.78,5,266
+43,Shared room in Fordham,37,Host_37,Bronx,Fordham,40.653214,-74.165957,Shared room,80,3,171,2024-06-18,0.49,3,118
+44,Private room in Williamsburg,53,Host_53,Brooklyn,Williamsburg,40.861935,-73.928756,Private room,209,5,238,2024-07-02,1.11,7,199
+45,Private room in Lower East Side,62,Host_62,Manhattan,Lower East Side,40.799006,-73.949627,Private room,43,3,152,2024-07-28,4.47,7,275
+46,Private room in New Dorp,29,Host_29,Staten Island,New Dorp,40.836202,-73.744252,Private room,179,4,248,2024-01-13,1.75,7,84
+47,Entire home/apt in Arden Heights,51,Host_51,Staten Island,Arden Heights,40.520114,-74.041493,Entire home/apt,343,5,13,2024-02-21,2.2,8,93
+48,Private room in Brooklyn Heights,44,Host_44,Brooklyn,Brooklyn Heights,40.79961,-74.221353,Private room,429,4,142,2024-07-09,4.19,8,9
+49,Shared room in Flushing,9,Host_9,Queens,Flushing,40.595418,-73.989541,Shared room,30,7,15,2024-04-07,4.21,10,78
+50,Entire home/apt in Lower East Side,60,Host_60,Manhattan,Lower East Side,40.885888,-74.190546,Entire home/apt,398,3,188,2024-03-20,3.08,2,83
+51,Shared room in Chelsea,87,Host_87,Manhattan,Chelsea,40.778877,-74.08413,Shared room,116,4,101,2024-02-19,3.48,4,52
+52,Shared room in St. George,6,Host_6,Staten Island,St. George,40.83983,-73.797718,Shared room,108,5,219,2024-11-12,0.44,6,6
+53,Private room in Upper East Side,82,Host_82,Manhattan,Upper East Side,40.608033,-73.80549,Private room,496,7,235,2024-12-05,2.23,9,333
+54,Private room in Tottenville,56,Host_56,Staten Island,Tottenville,40.852652,-74.115875,Private room,462,6,137,2024-06-28,1.3,2,142
+55,Shared room in Morrisania,86,Host_86,Bronx,Morrisania,40.64193,-74.107906,Shared room,117,3,14,2024-08-28,1.69,8,108
+56,Shared room in Forest Hills,36,Host_36,Queens,Forest Hills,40.803266,-73.870165,Shared room,22,5,97,2024-02-08,3.63,8,284
+57,Entire home/apt in Kingsbridge,12,Host_12,Bronx,Kingsbridge,40.689304,-73.957993,Entire home/apt,190,2,207,2024-12-08,1.6,10,188
+58,Private room in Morrisania,46,Host_46,Bronx,Morrisania,40.547822,-73.955275,Private room,399,4,138,2024-05-09,1.23,4,161
+59,Entire home/apt in Bushwick,95,Host_95,Brooklyn,Bushwick,40.590993,-74.151307,Entire home/apt,287,3,268,2024-10-10,4.9,4,151
+60,Entire home/apt in Lower East Side,36,Host_36,Manhattan,Lower East Side,40.849088,-73.934265,Entire home/apt,63,1,283,2024-05-23,4.73,8,52
+61,Private room in Kingsbridge,44,Host_44,Bronx,Kingsbridge,40.529633,-73.903805,Private room,134,1,129,2024-08-04,4.13,7,251
+62,Entire home/apt in Midtown,73,Host_73,Manhattan,Midtown,40.816296,-74.125872,Entire home/apt,195,1,127,2024-02-18,3.85,10,305
+63,Private room in Tottenville,57,Host_57,Staten Island,Tottenville,40.879036,-74.135717,Private room,192,7,219,2024-05-19,3.14,10,50
+64,Shared room in Park Slope,11,Host_11,Brooklyn,Park Slope,40.775748,-73.991548,Shared room,60,2,88,2024-09-03,0.87,7,230
+65,Private room in Midtown,91,Host_91,Manhattan,Midtown,40.735916,-73.807852,Private room,184,6,232,2024-02-22,1.24,5,320
+66,Entire home/apt in Brooklyn Heights,70,Host_70,Brooklyn,Brooklyn Heights,40.817051,-73.922726,Entire home/apt,155,6,76,2024-05-27,0.8,1,84
+67,Private room in Great Kills,16,Host_16,Staten Island,Great Kills,40.697518,-74.205757,Private room,279,6,155,2024-12-13,4.72,9,276
+68,Shared room in Upper East Side,42,Host_42,Manhattan,Upper East Side,40.880315,-73.700235,Shared room,84,1,46,2024-04-22,4.2,10,300
+69,Entire home/apt in Forest Hills,98,Host_98,Queens,Forest Hills,40.898778,-74.010263,Entire home/apt,427,2,240,2024-09-21,2.27,5,92
+70,Private room in Fordham,45,Host_45,Bronx,Fordham,40.777469,-74.09148,Private room,249,3,164,2024-11-04,4.3,6,210
+71,Entire home/apt in Morrisania,59,Host_59,Bronx,Morrisania,40.829971,-74.249367,Entire home/apt,85,3,129,2024-06-04,4.85,7,263
+72,Private room in Tottenville,7,Host_7,Staten Island,Tottenville,40.581423,-73.947929,Private room,136,5,185,2024-10-25,2.54,8,26
+73,Shared room in Jamaica,63,Host_63,Queens,Jamaica,40.663196,-74.126415,Shared room,51,1,122,2024-12-06,1.62,1,282
+74,Entire home/apt in Upper East Side,83,Host_83,Manhattan,Upper East Side,40.83389,-73.710865,Entire home/apt,466,2,255,2024-12-10,2.59,5,212
+75,Shared room in Brooklyn Heights,19,Host_19,Brooklyn,Brooklyn Heights,40.63595,-73.816755,Shared room,118,2,260,2024-12-05,4.33,5,212
+76,Private room in Astoria,93,Host_93,Queens,Astoria,40.715432,-74.060182,Private room,192,7,300,2024-10-22,2.5,3,228
+77,Private room in Arden Heights,59,Host_59,Staten Island,Arden Heights,40.517459,-73.840412,Private room,204,7,96,2024-12-08,2.9,4,210
+78,Shared room in Kingsbridge,84,Host_84,Bronx,Kingsbridge,40.849676,-74.007832,Shared room,58,4,18,2024-03-17,4.83,6,51
+79,Entire home/apt in Tottenville,93,Host_93,Staten Island,Tottenville,40.749304,-74.031384,Entire home/apt,113,4,79,2024-02-16,3.93,5,173
+80,Shared room in Chelsea,69,Host_69,Manhattan,Chelsea,40.77376,-74.091942,Shared room,117,3,249,2024-09-02,3.13,4,323
+81,Private room in Williamsburg,13,Host_13,Brooklyn,Williamsburg,40.62975,-74.219134,Private room,429,6,51,2024-08-06,3.5,1,23
+82,Private room in Long Island City,19,Host_19,Queens,Long Island City,40.531587,-73.771038,Private room,165,5,210,2024-10-22,3.98,3,89
+83,Private room in New Dorp,75,Host_75,Staten Island,New Dorp,40.860484,-73.877314,Private room,113,2,236,2024-11-09,2.35,1,238
+84,Private room in Williamsburg,45,Host_45,Brooklyn,Williamsburg,40.899749,-73.780665,Private room,340,3,217,2024-12-09,2.34,5,101
+85,Private room in Midtown,74,Host_74,Manhattan,Midtown,40.503239,-73.774213,Private room,223,5,151,2024-12-10,0.21,7,140
+86,Shared room in Lower East Side,64,Host_64,Manhattan,Lower East Side,40.600251,-73.834432,Shared room,93,7,117,2024-10-26,1.83,4,317
+87,Shared room in Williamsburg,83,Host_83,Brooklyn,Williamsburg,40.863851,-74.070304,Shared room,30,3,225,2024-01-19,1.89,3,46
+88,Entire home/apt in Riverdale,17,Host_17,Bronx,Riverdale,40.86562,-73.730697,Entire home/apt,442,5,187,2024-09-17,4.58,3,131
+89,Entire home/apt in Long Island City,60,Host_60,Queens,Long Island City,40.64631,-73.815125,Entire home/apt,78,2,115,2024-11-24,3.4,7,285
+90,Shared room in Chelsea,16,Host_16,Manhattan,Chelsea,40.769935,-73.990688,Shared room,136,3,134,2024-10-13,4.13,6,55
+91,Private room in Arden Heights,79,Host_79,Staten Island,Arden Heights,40.663318,-74.173123,Private room,153,6,32,2024-11-27,2.37,5,332
+92,Private room in Chelsea,15,Host_15,Manhattan,Chelsea,40.734936,-73.85037,Private room,89,2,275,2024-03-13,2.32,9,214
+93,Private room in Fordham,79,Host_79,Bronx,Fordham,40.84218,-74.195355,Private room,248,3,16,2024-12-12,1.16,8,120
+94,Shared room in Forest Hills,46,Host_46,Queens,Forest Hills,40.765107,-73.897063,Shared room,35,4,141,2024-04-04,4.75,8,46
+95,Entire home/apt in St. George,43,Host_43,Staten Island,St. George,40.734553,-73.802821,Entire home/apt,164,2,289,2024-04-03,4.17,9,106
+96,Entire home/apt in Park Slope,77,Host_77,Brooklyn,Park Slope,40.764423,-74.235821,Entire home/apt,41,3,74,2024-03-18,1.33,3,56
+97,Entire home/apt in Chelsea,76,Host_76,Manhattan,Chelsea,40.54546,-74.215043,Entire home/apt,205,1,89,2024-05-02,0.72,7,269
+98,Shared room in Belmont,76,Host_76,Bronx,Belmont,40.683217,-73.719786,Shared room,47,4,257,2024-04-20,0.31,9,154
+99,Private room in Upper East Side,55,Host_55,Manhattan,Upper East Side,40.743319,-74.213875,Private room,391,1,251,2024-12-15,0.46,2,164
+100,Shared room in Forest Hills,75,Host_75,Queens,Forest Hills,40.817238,-74.187072,Shared room,103,4,271,2024-05-15,2.58,7,50
+101,Private room in New Dorp,58,Host_58,Staten Island,New Dorp,40.625019,-74.078112,Private room,494,2,211,2024-06-27,2.32,7,48
+102,Entire home/apt in Long Island City,88,Host_88,Queens,Long Island City,40.722548,-73.927444,Entire home/apt,282,1,46,2024-02-03,2.22,6,66
+103,Private room in Arden Heights,86,Host_86,Staten Island,Arden Heights,40.740164,-74.056595,Private room,102,4,181,2024-11-25,2.17,1,147
+104,Entire home/apt in Arden Heights,20,Host_20,Staten Island,Arden Heights,40.805042,-73.934245,Entire home/apt,376,4,114,2024-02-12,4.24,6,58
+105,Shared room in Morrisania,79,Host_79,Bronx,Morrisania,40.640409,-74.150227,Shared room,26,5,136,2024-01-06,1.44,5,173
+106,Shared room in DUMBO,52,Host_52,Brooklyn,DUMBO,40.681458,-74.163425,Shared room,37,2,15,2024-02-24,2.7,7,214
+107,Shared room in Long Island City,77,Host_77,Queens,Long Island City,40.677245,-74.016792,Shared room,41,1,79,2024-03-25,3.13,2,139
+108,Private room in Tottenville,35,Host_35,Staten Island,Tottenville,40.771395,-73.982352,Private room,150,7,262,2024-02-12,2.21,5,347
+109,Entire home/apt in Astoria,51,Host_51,Queens,Astoria,40.615779,-74.184009,Entire home/apt,346,1,3,2024-04-10,4.73,3,130
+110,Entire home/apt in Kingsbridge,17,Host_17,Bronx,Kingsbridge,40.658828,-73.841877,Entire home/apt,234,5,117,2024-09-18,4.18,6,36
+111,Private room in Fordham,10,Host_10,Bronx,Fordham,40.546069,-74.238529,Private room,481,3,294,2024-07-19,2.08,7,148
+112,Shared room in Flushing,59,Host_59,Queens,Flushing,40.531459,-73.771212,Shared room,112,1,223,2024-02-08,2.23,7,268
+113,Private room in Flushing,100,Host_100,Queens,Flushing,40.64044,-73.722977,Private room,126,1,261,2024-11-04,2.7,4,178
+114,Entire home/apt in Bushwick,19,Host_19,Brooklyn,Bushwick,40.880517,-73.904628,Entire home/apt,171,2,88,2024-10-05,3.83,2,90
+115,Shared room in Morrisania,58,Host_58,Bronx,Morrisania,40.621128,-74.098929,Shared room,102,7,161,2024-03-15,0.43,8,323
+116,Shared room in Chelsea,10,Host_10,Manhattan,Chelsea,40.757867,-73.712447,Shared room,99,4,231,2024-01-02,1.91,5,39
+117,Shared room in Lower East Side,65,Host_65,Manhattan,Lower East Side,40.86362,-73.935589,Shared room,118,4,297,2024-09-26,3.72,1,230
+118,Shared room in Park Slope,61,Host_61,Brooklyn,Park Slope,40.533732,-73.89463,Shared room,148,2,31,2024-08-04,4.07,6,365
+119,Shared room in Midtown,57,Host_57,Manhattan,Midtown,40.663508,-74.063898,Shared room,132,5,267,2024-10-06,1.88,5,198
+120,Shared room in St. George,83,Host_83,Staten Island,St. George,40.789493,-73.88889,Shared room,105,1,168,2024-02-18,3.42,5,129
+121,Private room in New Dorp,11,Host_11,Staten Island,New Dorp,40.738016,-73.734099,Private room,338,6,72,2024-06-10,4.84,7,66
+122,Private room in Forest Hills,83,Host_83,Queens,Forest Hills,40.75841,-74.017126,Private room,445,3,65,2024-11-23,4.16,9,47
+123,Private room in Astoria,40,Host_40,Queens,Astoria,40.530866,-73.785564,Private room,132,2,174,2024-08-07,1.21,3,79
+124,Shared room in Lower East Side,95,Host_95,Manhattan,Lower East Side,40.572338,-73.868935,Shared room,29,6,172,2024-10-05,3.03,3,83
+125,Shared room in New Dorp,57,Host_57,Staten Island,New Dorp,40.613971,-73.838305,Shared room,31,4,186,2024-11-24,1.26,8,312
+126,Shared room in Riverdale,31,Host_31,Bronx,Riverdale,40.684672,-74.095026,Shared room,99,7,240,2024-04-12,3.42,10,225
+127,Shared room in Morrisania,54,Host_54,Bronx,Morrisania,40.692236,-74.045833,Shared room,61,7,102,2024-10-05,4.38,1,328
+128,Entire home/apt in Lower East Side,37,Host_37,Manhattan,Lower East Side,40.536685,-73.749222,Entire home/apt,82,7,82,2024-05-15,4.54,3,223
+129,Entire home/apt in Belmont,54,Host_54,Bronx,Belmont,40.589816,-74.074723,Entire home/apt,67,4,257,2024-06-08,1.99,2,191
+130,Entire home/apt in Chelsea,18,Host_18,Manhattan,Chelsea,40.746139,-73.751778,Entire home/apt,59,3,241,2024-12-27,0.78,8,229
+131,Entire home/apt in Chelsea,20,Host_20,Manhattan,Chelsea,40.548739,-74.118858,Entire home/apt,320,6,270,2024-07-04,3.9,4,154
+132,Entire home/apt in Tottenville,15,Host_15,Staten Island,Tottenville,40.616509,-74.24914,Entire home/apt,468,4,274,2024-01-21,2.63,4,73
+133,Shared room in Flushing,54,Host_54,Queens,Flushing,40.702931,-73.706418,Shared room,67,6,43,2024-09-12,0.43,9,278
+134,Private room in St. George,61,Host_61,Staten Island,St. George,40.637921,-73.846882,Private room,62,6,198,2024-06-09,3.76,6,34
+135,Shared room in Lower East Side,97,Host_97,Manhattan,Lower East Side,40.685849,-73.867536,Shared room,105,2,22,2024-06-18,1.76,3,350
+136,Entire home/apt in Bushwick,92,Host_92,Brooklyn,Bushwick,40.626238,-74.079458,Entire home/apt,437,4,18,2024-05-07,0.31,4,21
+137,Private room in Morrisania,33,Host_33,Bronx,Morrisania,40.63277,-74.181539,Private room,58,7,97,2024-05-12,4.32,1,335
+138,Private room in Jamaica,96,Host_96,Queens,Jamaica,40.606688,-74.204564,Private room,265,4,173,2024-03-16,3.49,6,265
+139,Private room in Fordham,78,Host_78,Bronx,Fordham,40.618256,-74.004746,Private room,461,2,279,2024-05-11,0.6,6,338
+140,Shared room in Riverdale,57,Host_57,Bronx,Riverdale,40.609822,-73.710985,Shared room,109,4,21,2024-12-28,4.57,10,222
+141,Shared room in Harlem,82,Host_82,Manhattan,Harlem,40.839468,-73.877051,Shared room,123,3,262,2024-12-22,0.88,1,73
+142,Entire home/apt in Fordham,9,Host_9,Bronx,Fordham,40.561375,-74.002543,Entire home/apt,160,7,187,2024-06-13,4.75,1,309
+143,Private room in Long Island City,98,Host_98,Queens,Long Island City,40.884208,-74.235748,Private room,79,5,70,2024-09-12,2.05,5,127
+144,Shared room in Brooklyn Heights,50,Host_50,Brooklyn,Brooklyn Heights,40.777592,-73.700754,Shared room,50,3,133,2024-12-15,1.15,10,146
+145,Entire home/apt in Williamsburg,10,Host_10,Brooklyn,Williamsburg,40.63897,-74.214284,Entire home/apt,271,2,227,2024-02-26,3.44,6,341
+146,Private room in Great Kills,21,Host_21,Staten Island,Great Kills,40.594694,-73.978288,Private room,404,6,89,2024-06-17,1.2,4,71
+147,Shared room in Forest Hills,48,Host_48,Queens,Forest Hills,40.659264,-73.855687,Shared room,139,7,282,2024-03-20,4.43,2,158
+148,Private room in Morrisania,99,Host_99,Bronx,Morrisania,40.686333,-73.965452,Private room,249,7,294,2024-02-05,4.86,2,230
+149,Shared room in DUMBO,76,Host_76,Brooklyn,DUMBO,40.707241,-74.082732,Shared room,66,7,66,2024-07-17,4.56,1,63
+150,Shared room in Park Slope,29,Host_29,Brooklyn,Park Slope,40.550068,-74.083446,Shared room,108,5,145,2024-02-09,1.06,9,140
+151,Shared room in St. George,83,Host_83,Staten Island,St. George,40.837012,-73.94001,Shared room,63,5,297,2024-03-06,3.33,10,172
+152,Entire home/apt in Harlem,83,Host_83,Manhattan,Harlem,40.755596,-73.976079,Entire home/apt,434,5,135,2024-11-07,3.86,7,316
+153,Shared room in Great Kills,39,Host_39,Staten Island,Great Kills,40.675842,-73.983662,Shared room,143,2,207,2024-05-15,0.46,1,80
+154,Shared room in Park Slope,19,Host_19,Brooklyn,Park Slope,40.804266,-73.966761,Shared room,100,7,163,2024-12-28,1.79,7,66
+155,Entire home/apt in Chelsea,60,Host_60,Manhattan,Chelsea,40.845666,-74.020026,Entire home/apt,102,3,230,2024-04-05,0.57,5,196
+156,Shared room in Park Slope,93,Host_93,Brooklyn,Park Slope,40.509271,-73.730122,Shared room,100,2,81,2024-08-17,2.39,5,254
+157,Entire home/apt in Tottenville,28,Host_28,Staten Island,Tottenville,40.714676,-73.784055,Entire home/apt,338,3,24,2024-01-10,2.52,8,146
+158,Private room in Riverdale,94,Host_94,Bronx,Riverdale,40.577862,-73.945727,Private room,227,7,206,2024-06-02,2.06,10,287
+159,Shared room in Upper East Side,58,Host_58,Manhattan,Upper East Side,40.875579,-73.834769,Shared room,91,7,60,2024-03-04,2.03,6,285
+160,Shared room in DUMBO,52,Host_52,Brooklyn,DUMBO,40.682795,-73.916557,Shared room,148,1,23,2024-01-05,3.6,8,265
+161,Private room in New Dorp,79,Host_79,Staten Island,New Dorp,40.702926,-73.969657,Private room,203,2,201,2024-10-24,4.23,10,172
+162,Private room in Morrisania,61,Host_61,Bronx,Morrisania,40.623071,-73.755678,Private room,457,1,188,2024-06-22,0.64,7,298
+163,Private room in Lower East Side,34,Host_34,Manhattan,Lower East Side,40.568205,-73.904036,Private room,375,7,296,2024-10-08,3.63,10,245
+164,Entire home/apt in Tottenville,88,Host_88,Staten Island,Tottenville,40.667512,-74.022872,Entire home/apt,164,1,293,2024-12-04,1.03,8,160
+165,Shared room in Brooklyn Heights,100,Host_100,Brooklyn,Brooklyn Heights,40.899249,-73.986896,Shared room,140,7,31,2024-12-05,2.64,9,166
+166,Entire home/apt in Belmont,59,Host_59,Bronx,Belmont,40.693672,-73.723464,Entire home/apt,312,3,279,2024-06-22,3.88,5,312
+167,Private room in Forest Hills,29,Host_29,Queens,Forest Hills,40.691921,-73.941732,Private room,192,7,147,2024-12-07,3.48,8,162
+168,Entire home/apt in Long Island City,74,Host_74,Queens,Long Island City,40.516827,-73.724577,Entire home/apt,386,5,194,2024-07-27,1.79,3,148
+169,Private room in Chelsea,84,Host_84,Manhattan,Chelsea,40.778469,-74.1745,Private room,171,6,245,2024-04-07,4.16,5,287
+170,Entire home/apt in Arden Heights,32,Host_32,Staten Island,Arden Heights,40.632117,-73.990178,Entire home/apt,65,6,271,2024-04-21,1.24,2,211
+171,Shared room in Williamsburg,21,Host_21,Brooklyn,Williamsburg,40.614166,-74.217461,Shared room,124,6,243,2024-08-21,1.08,5,164
+172,Entire home/apt in Lower East Side,69,Host_69,Manhattan,Lower East Side,40.898869,-74.031653,Entire home/apt,418,6,19,2024-03-14,4.42,3,18
+173,Shared room in Riverdale,38,Host_38,Bronx,Riverdale,40.68174,-73.897278,Shared room,29,1,152,2024-10-20,0.63,6,145
+174,Entire home/apt in Tottenville,65,Host_65,Staten Island,Tottenville,40.602906,-74.147591,Entire home/apt,279,3,98,2024-02-11,0.9,8,331
+175,Shared room in Long Island City,87,Host_87,Queens,Long Island City,40.538154,-73.710073,Shared room,69,2,207,2024-07-17,1.71,7,342
+176,Entire home/apt in Belmont,1,Host_1,Bronx,Belmont,40.732984,-73.934917,Entire home/apt,173,4,120,2024-08-25,1.41,6,154
+177,Shared room in Long Island City,31,Host_31,Queens,Long Island City,40.807936,-73.87034,Shared room,35,6,60,2024-08-10,0.88,9,360
+178,Shared room in Long Island City,29,Host_29,Queens,Long Island City,40.666338,-73.947921,Shared room,76,2,244,2024-03-15,3.76,10,191
+179,Shared room in Morrisania,28,Host_28,Bronx,Morrisania,40.866898,-74.188285,Shared room,83,6,41,2024-09-15,2.69,6,39
+180,Entire home/apt in Arden Heights,74,Host_74,Staten Island,Arden Heights,40.582161,-73.929269,Entire home/apt,314,2,84,2024-06-28,2.65,2,348
+181,Private room in Lower East Side,8,Host_8,Manhattan,Lower East Side,40.769107,-74.080507,Private room,272,2,262,2024-07-15,2.86,9,236
+182,Private room in Upper East Side,1,Host_1,Manhattan,Upper East Side,40.897649,-73.735979,Private room,421,2,296,2024-02-02,2.18,2,277
+183,Entire home/apt in Upper East Side,37,Host_37,Manhattan,Upper East Side,40.897143,-74.039636,Entire home/apt,249,2,69,2024-11-24,3.26,7,191
+184,Entire home/apt in Kingsbridge,88,Host_88,Bronx,Kingsbridge,40.897139,-74.033818,Entire home/apt,378,7,276,2024-03-21,4.32,2,91
+185,Entire home/apt in Bushwick,97,Host_97,Brooklyn,Bushwick,40.829344,-74.113868,Entire home/apt,51,3,237,2024-11-24,2.77,9,194
+186,Private room in Flushing,25,Host_25,Queens,Flushing,40.596267,-74.21299,Private room,488,6,57,2024-01-26,3.33,10,8
+187,Private room in St. George,77,Host_77,Staten Island,St. George,40.715904,-73.835088,Private room,384,6,24,2024-04-24,0.32,8,119
+188,Shared room in Midtown,38,Host_38,Manhattan,Midtown,40.620706,-74.171207,Shared room,79,7,294,2024-06-19,3.03,6,121
+189,Private room in New Dorp,39,Host_39,Staten Island,New Dorp,40.698248,-73.71524,Private room,180,1,285,2024-10-24,4.57,7,284
+190,Private room in Morrisania,90,Host_90,Bronx,Morrisania,40.596387,-74.12606,Private room,253,4,76,2024-05-13,1.0,9,242
+191,Entire home/apt in Brooklyn Heights,72,Host_72,Brooklyn,Brooklyn Heights,40.632105,-74.206511,Entire home/apt,251,4,285,2024-09-05,2.0,5,104
+192,Entire home/apt in Belmont,69,Host_69,Bronx,Belmont,40.515819,-74.209969,Entire home/apt,410,7,97,2024-01-09,1.95,10,308
+193,Entire home/apt in Arden Heights,62,Host_62,Staten Island,Arden Heights,40.798752,-73.835118,Entire home/apt,146,7,170,2024-05-01,1.14,4,60
+194,Shared room in DUMBO,27,Host_27,Brooklyn,DUMBO,40.759489,-74.080368,Shared room,121,2,282,2024-06-25,1.49,8,273
+195,Private room in Forest Hills,60,Host_60,Queens,Forest Hills,40.72501,-74.128299,Private room,90,7,240,2024-06-07,1.92,7,23
+196,Private room in Williamsburg,71,Host_71,Brooklyn,Williamsburg,40.727916,-74.114848,Private room,339,5,213,2024-05-05,1.06,4,194
+197,Private room in Great Kills,98,Host_98,Staten Island,Great Kills,40.555983,-73.9494,Private room,460,4,251,2024-08-06,3.69,6,86
+198,Shared room in DUMBO,8,Host_8,Brooklyn,DUMBO,40.837018,-74.122712,Shared room,28,7,38,2024-11-02,3.85,7,70
+199,Entire home/apt in Williamsburg,65,Host_65,Brooklyn,Williamsburg,40.763714,-74.241348,Entire home/apt,273,3,30,2024-10-21,3.37,10,247
+200,Private room in Arden Heights,2,Host_2,Staten Island,Arden Heights,40.542807,-74.197027,Private room,48,5,140,2024-09-10,0.18,7,91
